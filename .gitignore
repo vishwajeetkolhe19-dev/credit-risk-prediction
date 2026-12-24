@@ -1,29 +1,15 @@
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+cs-training.csv
+cs-test.csv
+sampleEntry.csv
+Data Dictionary.xls
 
-# Virtual environment
+# Python environment
 .venv/
-venv/
-
-# Python cache
 __pycache__/
 *.pyc
 
-# Jupyter
-.ipynb_checkpoints/
-
-# IDE
-.vscode/
-
-# Sensitive files
+# Environment variables
 .env
-
-# Dataset files - do not upload large/private datasets
-data/raw/*
-data/processed/*
-
-# Model files
-models/*.pkl
-models/*.joblib
-
-# OS files
-.DS_Store
-Thumbs.db
